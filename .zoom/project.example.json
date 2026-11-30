@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "projectId": "example-project-unique-suffix",
+  "projectName": "Example Project",
+  "repository": {
+    "url": null
+  },
+  "memoryProvider": "zoom-canvas",
+  "documents": {
+    "overview": null,
+    "architecture": null,
+    "sessions": null,
+    "lessons": null,
+    "tracker": null
+  },
+  "pendingCreates": {},
+  "memory": {
+    "checkpointOnDemand": true,
+    "requireWriteApproval": true,
+    "maxRecentCheckpoints": 3
+  }
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Focus Board</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: clamp(1rem, 6vw, 4rem) 1rem;
+      min-height: 100vh;
+      color: #152423;
+      background: #edf4ef;
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+
+    main {
+      max-width: 36rem;
+      margin: auto;
+      padding: clamp(1.25rem, 5vw, 2.5rem);
+      border: 1px solid #cddbd2;
+      border-radius: 1.25rem;
+      background: #fff;
+      box-shadow: 0 1rem 3rem #173d2914;
+    }
+
+    h1 {
+      margin: 0 0 1.25rem;
+      font-size: clamp(2rem, 7vw, 3rem);
+      line-height: 1.1;
+      letter-spacing: -.045em;
+    }
+
+    ul {
+      display: grid;
+      gap: .65rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    label {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      min-height: 3.25rem;
+      padding: .75rem 1rem;
+      border: 1px solid #cddbd2;
+      border-radius: .65rem;
+      cursor: pointer;
+    }
+
+    label:has(input:checked) { background: #e3f4eb; }
+    label:focus-within { outline: 2px solid #17613f; outline-offset: 2px; }
+    input { width: 1.15rem; height: 1.15rem; margin: 0; accent-color: #17613f; }
+    input:checked + span { text-decoration: line-through; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Focus Board</h1>
+    <ul>
+      <li><label><input type="checkbox"><span>Choose today’s priority</span></label></li>
+      <li><label><input type="checkbox"><span>Finish one focused task</span></label></li>
+      <li><label><input type="checkbox"><span>Write down the next step</span></label></li>
+    </ul>
+  </main>
+</body>
+</html>
